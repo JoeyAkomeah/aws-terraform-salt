@@ -6,13 +6,13 @@ Automated provisioning and configuration of AWS infrastructure using Terraform a
 
 ## Architecture
 
-![Architecture](images/architecture.png)
+![Architecture](images/architectural design.png)
 
 ---
 
 ## Live Demo
 
-![Web Deployment](images/aws-site.png)
+![Web Deployment](images/fireworks composer screenshot.png)
 
 ---
 
